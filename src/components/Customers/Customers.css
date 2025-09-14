@@ -1,0 +1,75 @@
+/* Customers.css */
+
+.customers {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgb(0 0 0 / 0.07);
+  margin-bottom: 40px;
+}
+
+.customers h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #1e293b;
+  user-select: none;
+}
+
+.customers form {
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: inset 4px 4px 8px #e2e8f0,
+              inset -4px -4px 8px #ffffff;
+  margin-bottom: 30px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.customers form input,
+.customers form select {
+  flex: 1 1 250px;
+  font-size: 16px;
+}
+
+.customers form button {
+  flex: 0 0 130px;
+  align-self: center;
+  font-size: 16px;
+}
+
+.customers table {
+  font-size: 15px;
+  border-spacing: 0 15px;
+  width: 100%;
+}
+
+.customers table th,
+.customers table td {
+  padding: 16px 20px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  color: #475569;
+}
+
+.customers table th {
+  font-weight: 700;
+  color: #334155;
+}
+
+.customers table tr:hover td {
+  background-color: #e0e7ff;
+  cursor: pointer;
+}
+
+.customers button.delete-btn {
+  background-color: #ef4444;
+  box-shadow: 0 4px 10px rgb(239 68 68 / 0.4);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.customers button.delete-btn:hover {
+  background-color: #b91c1c;
+  box-shadow: 0 6px 14px rgb(185 28 28 / 0.6);
+}

@@ -1,0 +1,31 @@
+/* src/Sales/Sales.css */
+.sale-form {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 1rem;
+  align-items: center;
+  max-width: 600px;
+}
+
+.sale-form .form-group {
+  display: contents; /* This makes the label and input part of the grid */
+}
+
+.sale-form label {
+  font-weight: bold;
+  text-align: right;
+  padding-right: 0.5rem;
+}
+
+.sale-form input,
+.sale-form select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.sale-form button {
+  grid-column: 2; /* Place the button in the second column */
+  justify-self: start; /* Align it to the start of the grid cell */
+  margin-top: 1rem;
+}

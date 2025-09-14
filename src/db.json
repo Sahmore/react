@@ -1,0 +1,20 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "makoenya",
+      "description": "Crispy wings",
+      "category": "Food",
+      "price": 0.99,
+      "quantity": 10
+    },
+    {
+      "id": 2,
+      "name": "lichips",
+      "description": "Chili chips",
+      "category": "Food",
+      "price": 20.0,
+      "quantity": 8
+    }
+  ]
+}

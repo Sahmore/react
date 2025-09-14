@@ -1,0 +1,24 @@
+/* src/Stock/Stock.css */
+.stock form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+}
+
+.stock label {
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.stock input, .stock select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.stock small {
+  display: block;
+  color: #666;
+  margin-top: 0.25rem;
+}
